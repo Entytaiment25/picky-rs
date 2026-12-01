@@ -1,6 +1,6 @@
 [package]
 name = "picky"
-version = "7.0.0-rc.30"
+version = "7.0.0-rc.31"
 authors = [
     "Benoît CORTIER <bcortier@devolutions.net>",
     "Jonathan Trepanier <jtrepanier@devolutions.net>",
